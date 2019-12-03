@@ -1,4 +1,4 @@
----
+
 **MVP List**
 ---
 EverQuote, an EverNote clone, is a revolutionary note-taking application that provides rich text editing capabilities as well as powerful digital notebook management and organization.
