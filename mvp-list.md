@@ -24,6 +24,7 @@ Everquote, an Evernote clone, is a revolutionary note-taking application that pr
 * Logged in users can create new tags for notes
 * Logged in users can view all tags created, as well as all notes with a specific tag
 * Logged in users can edit/delete existing tags
+
 **6. Rich-text editing (12/15/2019, 2 days)**
 * Logged in users have rich text format editing capabilities to edit notes with immediate preview and auto-save
 
