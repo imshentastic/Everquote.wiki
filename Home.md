@@ -1,8 +1,9 @@
 Welcome to the EverQuote wiki!
 
-**# EverQuote Design Documents**
-EverQuot Live
-* MVP list
+**EverQuote Design Documents**
+---
+EverQuote Live
+* [MVP list](https://github.com/appacademy/everquote/wiki/mvp-list)
 * Schema
 * Sample State
 * Frontend routes and components
