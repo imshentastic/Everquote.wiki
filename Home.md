@@ -1,10 +1,10 @@
-Welcome to the EverQuote wiki!
+Welcome to the Everquote wiki!
 
-**EverQuote Design Documents**
+**Everquote Design Documents**
 ---
-EverQuote Live
-* [MVP list](https://github.com/imshentastic/EverQuote/wiki/mvp-list)
-* [Schema](https://github.com/imshentastic/EverQuote/wiki/schema)
+Everquote Live
+* [MVP list](https://github.com/imshentastic/Everquote/wiki/mvp-list)
+* [Schema](https://github.com/imshentastic/Everquote/wiki/schema)
 * Sample State
 * Frontend routes and components
 * Backend routes
