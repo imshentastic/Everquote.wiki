@@ -4,7 +4,7 @@ Welcome to the EverQuote wiki!
 ---
 EverQuote Live
 * [MVP list](https://github.com/appacademy/everquote/wiki/mvp-list)
-* Schema
+* [Schema](https://github.com/appacademy/everquote/wiki/schema)
 * Sample State
 * Frontend routes and components
 * Backend routes
