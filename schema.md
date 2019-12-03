@@ -46,6 +46,7 @@
 | Column Name     | Data Type | Details                   |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
+| note_id         | integer   | not null, indexed, foreign key| 
 | hashtag         | string    | not null,                 |
 | created_at      | datetime  | not null                  | 
 | updated_at      | datetime  | not null                  | 
