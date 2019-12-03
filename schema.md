@@ -41,6 +41,7 @@
 | updated_at      | datetime  | not null                  | 
 
 * index on user_id
+* create a default "trash" notebook
 
 ## **tags**
 | Column Name     | Data Type | Details                   |
