@@ -26,23 +26,27 @@
 | user_id         | integer   | not null, indexed, foreign key|
 | notebook_id     | integer   | indexed, foreign key      |
 | tag_id          | integer   | indexed, foreign key      |
+| starred         | boolean   |                           |
 | created_at      | datetime  | not null                  | 
 | updated_at      | datetime  | not null                  | 
 
 * index on user_id
 * index on notebook_id
+* starred, default = false
 
 ## **notebooks**
 | Column Name     | Data Type | Details                   |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
 | title           | string    |                           |
-| user_id         | integer   | not null, indexed, foreign key| 
+| user_id         | integer   | not null, indexed, foreign key|
+| starred         | boolean   |                           | 
 | created_at      | datetime  | not null                  | 
 | updated_at      | datetime  | not null                  | 
 
 * index on user_id
 * create a default "trash" notebook
+* starred, default = false
 
 ## **tags**
 | Column Name     | Data Type | Details                   |
@@ -50,8 +54,11 @@
 | id              | integer   | not null, primary key     |
 | note_id         | integer   | not null, indexed, foreign key| 
 | hashtag         | string    | not null                  |
+| starred         | boolean   |                           |
 | created_at      | datetime  | not null                  | 
 | updated_at      | datetime  | not null                  | 
+
+* starred, default = false
 
 ## **tagged notes**
 | Column Name     | Data Type | Details                   |
