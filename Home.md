@@ -5,6 +5,6 @@ Welcome to the Everquote wiki!
 Everquote Live
 * [MVP list](https://github.com/imshentastic/Everquote/wiki/mvp-list)
 * [Schema](https://github.com/imshentastic/Everquote/wiki/schema)
-* Sample State
+* [Sample State] (https://github.com/imshentastic/Everquote/wiki/sample-state)
 * Frontend routes and components
 * Backend routes
