@@ -29,3 +29,5 @@ Everquote, an Evernote clone, is a revolutionary note-taking application that pr
 * Logged in users have rich text format editing capabilities to edit notes with immediate preview and auto-save
 
 **7. Production README (12/16/2019, 1 day)**
+
+(//My plan is to finish these features, work on rich text formatting, and look into auto-saving as a bonus feature. Thematically, I was thinking of throwing in a random inspirational quote on a modal and possibly other relevant spaces. If I have a ton of extra time, I'd like to set up a toggle mode that suggests auto-complete quotes based on the last words typed)
