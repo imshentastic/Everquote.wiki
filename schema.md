@@ -33,7 +33,7 @@
 * index on user_id
 * index on notebook_id
 * starred, default = false
-* trashed, default = false, until true deletion
+* trashed, default = false, until true deletion of note
 
 ## **notebooks**
 | Column Name     | Data Type | Details                   |
@@ -45,11 +45,12 @@
 | created_at      | datetime  | not null                  | 
 | updated_at      | datetime  | not null                  |
 | default         | boolean   |                           |
+| trashed         | boolean   |                           | 
 
 * index on user_id
-* create a default "trash" notebook
 * starred, default = false
 * notebook.default is a boolean that indicates whether notebook can be deleted (first notebook cannot be deleted)
+* trashed, default = false, until true deletion of notebook
 
 ## **tags**
 | Column Name     | Data Type | Details                   |
@@ -62,6 +63,7 @@
 | updated_at      | datetime  | not null                  | 
 
 * starred, default = false
+* tags can be trashed, but unlike notes and notebooks, are immediately deleted (cannot be restored)
 
 ## **tagged notes**
 | Column Name     | Data Type | Details                   |
