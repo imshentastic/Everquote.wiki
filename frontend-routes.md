@@ -18,27 +18,23 @@ The following frontend routes defined in `App` will render the components in `Ma
 * `/notes`
     * `NoteIndex`
         * `NoteIndexItem`
-* `/notes/new`
-    * `NoteForm`
-* `/notes/:noteId`
     * `NoteShow`
-* `/notes/:noteId/edit`
-    * `NoteForm`
 * `/notebooks`
     * `NotebookIndex`
         * `NotebookIndexItem`
-* `/notebooks/new`
-    * `NotebookForm`
-* `/notebooks/:notebookId`
     * `NotebookShow`
-* `/notebooks/:notebookId/edit`
-    * `NotebookForm`
+* `/shortcuts`
+    * `ShortcutIndex`
 * `/tags`
     * `TagIndex`
         * `TagIndexItem`
 * `/tags/new`
     * `TagForm`
 * `/tags/:TagId`
-    * `TagShow`
+    * `NotesShow with tag parameters`
 * `/tags/:TagId/edit`
     * `TagForm`
+* `/trash`
+    * `NoteIndex with trashed:true`
+    * `NotebookIndex with trashed:true`
+    * `TagIndex with trashed:true`
