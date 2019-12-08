@@ -9,13 +9,14 @@
 | id              | integer   | not null, primary key     |
 | email           | string    | not null, indexed, unique |
 | password_digest | string    | not null                  |
-| full_name       | string    | not null                  |
+| full_name       | string    |                  |
 | session_token   | string    | not null, indexed, unique | 
 | created_at      | datetime  | not null                  | 
 | updated_at      | datetime  | not null                  | 
 
 * index on email, unique: true
 * index on session_token, unique: true
+* full_name is null (only require email and password for signup)
 
 ## **notes**
 | Column Name     | Data Type | Details                   |
@@ -23,16 +24,16 @@
 | id              | integer   | not null, primary key     |
 | heading         | string    |                           |
 | body            | string    |                           | 
-| user_id         | integer   | not null, indexed, foreign key|
 | notebook_id     | integer   | indexed, foreign key      |
-| tag_id          | integer   | indexed, foreign key      |
 | starred         | boolean   |                           |
 | created_at      | datetime  | not null                  | 
-| updated_at      | datetime  | not null                  | 
+| updated_at      | datetime  | not null                  |
+| trashed         | boolean   |                           | 
 
 * index on user_id
 * index on notebook_id
 * starred, default = false
+* trashed, default = false, until true deletion
 
 ## **notebooks**
 | Column Name     | Data Type | Details                   |
@@ -42,11 +43,13 @@
 | user_id         | integer   | not null, indexed, foreign key|
 | starred         | boolean   |                           | 
 | created_at      | datetime  | not null                  | 
-| updated_at      | datetime  | not null                  | 
+| updated_at      | datetime  | not null                  |
+| default         | boolean   |                           |
 
 * index on user_id
 * create a default "trash" notebook
 * starred, default = false
+* notebook.default is a boolean that indicates whether notebook can be deleted (first notebook cannot be deleted)
 
 ## **tags**
 | Column Name     | Data Type | Details                   |
