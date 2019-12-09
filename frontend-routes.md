@@ -36,5 +36,5 @@ The following frontend routes defined in `App` will render the components in `Ma
     * `TagForm`
 * `/trash`
     * `NoteIndex with trashed:true`
-    * `NotebookIndex with trashed:true`
-    * `TagIndex with trashed:true`
+
+Note: Notebooks and tags are deleted immediately, whereas notes are put in trash where they can be restored
