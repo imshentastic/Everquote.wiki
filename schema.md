@@ -30,7 +30,6 @@
 | updated_at      | datetime  | not null                  |
 | trashed         | boolean   |                           | 
 
-* index on user_id
 * index on notebook_id
 * starred, default = false
 * trashed, default = false, until true deletion of note
