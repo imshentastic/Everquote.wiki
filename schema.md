@@ -74,6 +74,6 @@
 | updated_at      | datetime  | not null                  | 
 
 * joins_table between tags and user
-*users have notebooks that may have notes (may have tags)
-* users have tags through either notebooks or notes
+* users have notebooks that may have notes (whichmay have tags)
+* users have tags through notebooks or notes
 
