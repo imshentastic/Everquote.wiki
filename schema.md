@@ -64,16 +64,16 @@
 * starred, default = false
 * tags can be trashed, but unlike notes and notebooks, are immediately deleted (cannot be restored)
 
-## **tagged notes**
+## **user's tags**
 | Column Name     | Data Type | Details                   |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
-| user_id         | integer   | not null, indexed, foreign key| 
-| tag_id          | integer   | not null, indexed, foreign key|
+| user_id         | integer   | indexed, foreign key| 
+| tag_id          | integer   | indexed, foreign key|
 | created_at      | datetime  | not null                  | 
 | updated_at      | datetime  | not null                  | 
 
 * joins_table between tags and user
-*users have notebooks(may have tags) that may have notes (may have tags)
+*users have notebooks that may have notes (may have tags)
 * users have tags through either notebooks or notes
 
