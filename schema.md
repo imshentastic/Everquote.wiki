@@ -25,6 +25,7 @@
 | heading         | string    |                           |
 | body            | string    |                           | 
 | notebook_id     | integer   | indexed, foreign key      |
+| user_id         | integer   | indexed, foreign key      |
 | starred         | boolean   |                           |
 | created_at      | datetime  | not null                  | 
 | updated_at      | datetime  | not null                  |
